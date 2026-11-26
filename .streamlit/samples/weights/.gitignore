@@ -1,0 +1,14 @@
+weights/*.pth
+weights/*.pt
+samples/*.png
+samples/*.jpg
+samples/*.jpeg
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+*.pdf
+.DS_Store
+.idea/
+.vscode/
